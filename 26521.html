@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden  Spoon  Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <span class="brand-mark">🍽️</span>
+                <div>
+                    <h1>Golden Spoon</h1>
+                    <p>Fine dining & cozy moments</p>
+                </div>
+            </div>
+            <button class="nav-toggle" aria-controls="main-navigation" aria-expanded="false" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav id="main-navigation" class="main-nav" aria-hidden="true">
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#specials">Specials</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <span class="eyebrow">Welcome to our restaurant</span>
+            <h2>Delicious flavors, crafted with care</h2>
+            <p>Experience a warm atmosphere, fresh ingredients, and unforgettable dishes made to delight every guest.</p>
+            <div class="hero-actions">
+                <a class="button button-primary" href="#menu">View Menu</a>
+                <a class="button button-secondary" href="#contact">Reserve Table</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section id="about" class="section section-about">
+            <div class="container section-grid">
+                <div>
+                    <h2>Our Story</h2>
+                    <p>Golden Spoon is a neighborhood restaurant where every plate is made from scratch with fresh, locally sourced ingredients. We believe great food brings people together.</p>
+                    <p>Whether you're joining us for a family dinner or a cozy date night, our menu offers something for every taste.</p>
+                    <ul class="feature-list">
+                        <li>Fresh seasonal ingredients</li>
+                        <li>Handcrafted meals every day</li>
+                        <li>Relaxed atmosphere for friends and family</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>Opening Hours</h3>
+                    <p>Monday - Friday: 11am - 10pm</p>
+                    <p>Saturday - Sunday: 10am - 11pm</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="section section-menu">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">Signature dishes</span>
+                    <h2>Explore our menu</h2>
+                </div>
+                <div class="menu-grid">
+                    <article class="menu-card">
+                        <div class="menu-top">
+                            <h3>Herb-Roasted Chicken</h3>
+                            <span class="price">$24</span>
+                        </div>
+                        <p>Perfectly seasoned chicken served with roasted vegetables and garlic mashed potatoes.</p>
+                    </article>
+                    <article class="menu-card">
+                        <div class="menu-top">
+                            <h3>Seared Salmon Bowl</h3>
+                            <span class="price">$28</span>
+                        </div>
+                        <p>Fresh salmon on a bed of quinoa, greens, and citrus dressing.</p>
+                    </article>
+                    <article class="menu-card">
+                        <div class="menu-top">
+                            <h3>Charred Vegetable Pasta</h3>
+                            <span class="price">$20</span>
+                        </div>
+                        <p>House-made pasta tossed with seasonal vegetables, pesto, and parmesan.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="specials" class="section section-specials">
+            <div class="container specials-grid">
+                <div class="specials-card">
+                    <h2>Weekend Chef's Special</h2>
+                    <p>Enjoy an exclusive three-course dinner created by our chef, featuring fresh seafood, artisan sides, and a decadent dessert.</p>
+                    <a class="button button-primary" href="#contact">Book Now</a>
+                </div>
+                <div class="testimonials-card">
+                    <h3>What guests say</h3>
+                    <p>"Amazing food and a welcoming atmosphere. Our family loved the salmon bowl and the dessert was perfect."</p>
+                    <span class="testimonial-author">— Maya R.</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section id="contact" class="section section-contact">
+        <div class="container contact-grid">
+            <div class="contact-card">
+                <h2>Reserve a table</h2>
+                <p>Book your next meal with us and enjoy a memorable dining experience.</p>
+                <form id="reservation-form" class="contact-form">
+                    <label>
+                        Name
+                        <input type="text" name="name" placeholder="Your name" required>
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" name="email" placeholder="you@example.com" required>
+                    </label>
+                    <label>
+                        Guests
+                        <input type="number" name="guests" min="1" max="12" value="2" required>
+                    </label>
+                    <label>
+                        Message
+                        <textarea name="request" rows="4" placeholder="Any special requests"></textarea>
+                    </label>
+                    <button type="submit" class="button button-primary">Send Request</button>
+                    <p id="reservation-message" class="form-message" aria-live="polite"></p>
+                </form>
+            </div>
+            <div class="contact-info">
+                <div class="info-block">
+                    <h3>Contact</h3>
+                    <p>123 Flavor Street, Food City</p>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Email: hello@goldenspoon.com</p>
+                </div>
+                <div class="info-block">
+                    <h3>Follow Us</h3>
+                    <p>Instagram: @goldenspoon</p>
+                    <p>Facebook: Golden Spoon Restaurant</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-note">&copy; 2026 Golden Spoon Restaurant. All rights reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
